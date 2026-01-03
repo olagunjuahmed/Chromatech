@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1864306_chroma_0.test_table_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>test_table_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-03 15:21:00</sys_created_on>
+        <sys_id>c7b4e55083de32d0a7dca9e0deaad36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1864306_chroma_0.test_table_user</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_user_role_c7b4e55083de32d0a7dca9e0deaad36f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-03 15:21:00</sys_updated_on>
+    </sys_user_role>
+</record_update>
