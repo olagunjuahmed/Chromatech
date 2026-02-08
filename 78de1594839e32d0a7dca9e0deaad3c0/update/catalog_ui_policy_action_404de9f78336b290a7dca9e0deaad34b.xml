@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Request Hardware">c34371ef83763290a7dca9e0deaad368</catalog_item>
+        <catalog_variable>IO:cfe9a5338336b290a7dca9e0deaad383</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-08 09:28:37</sys_created_on>
+        <sys_id>404de9f78336b290a7dca9e0deaad34b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>utp_cable</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_404de9f78336b290a7dca9e0deaad34b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-08 09:28:37</sys_updated_on>
+        <table/>
+        <ui_policy display_value="utp cable sub sub category">c4aca1b78336b290a7dca9e0deaad342</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>utp_cable</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=404de9f78336b290a7dca9e0deaad34b"/>
+</record_update>

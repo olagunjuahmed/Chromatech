@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="STP Cable">fd0aa9338336b290a7dca9e0deaad37d</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>adeayo.akanni</sys_created_by>
+        <sys_created_on>2026-02-08 09:16:00</sys_created_on>
+        <sys_id>6b3a21738336b290a7dca9e0deaad3fb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>d-link-stp 4-pair</sys_name>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>adeayo.akanni</sys_updated_by>
+        <sys_updated_on>2026-02-08 09:17:38</sys_updated_on>
+        <text>d-link-stp 4-pair</text>
+        <value>d-link-stp 4-pair</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=6b3a21738336b290a7dca9e0deaad3fb"/>
+</record_update>
