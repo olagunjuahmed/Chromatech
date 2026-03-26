@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=safari,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2998000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build>glide-zurich-07-01-2025__patch4-11-14-2025_12-03-2025_1405.zip</compiler_build>
+        <copied_from>964d064d8362b654a7dca9e0deaad34b</copied_from>
+        <copied_from_name>Copy of Chroma Flow</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>copy_of_copy_of_chroma_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛ChromaTech Customer Queries Record","reference":"x_1864306_chroma_0_chromatech_customer_queries","reference_display":"ChromaTech Customer Queries","type":"reference","base_type":"reference","usedInstances":{"7cfb5832-be39-4d63-b685-4177ddfee603":["record"],"9e71f667-175c-436e-9f5a-ebbe709d3d27":["record"],"e224e007-be4c-43c9-91d1-077bbcf0147d":["record"],"11900769-090d-482d-ba30-0c93c47a9ffb":["record"],"57fc9d93-b3ef-4d11-ba09-1bcec8c65ccc":["record"],"1065c522-a5f4-448b-86d4-31b48648593d":["record"],"bef345fa-172d-4b8b-af09-1f820f31c817":["record"],"995e9c4f-7174-42b0-bb57-6a3221e1f697":["record"],"6d9374e9-b37f-454b-9df4-12091ceced1a":["record"],"9eec2dee-a311-4c11-a0fc-a0d809ab53a4":["record"],"b8144dda-eb5a-4ec8-848e-e33f19395cf5":["record"],"4c166f34-7430-4312-bfb6-94d3d6ad0a18":["record"]},"attributes":{}},{"name":"Created_1.current.assignment_group.manager","label":"Trigger - Record Created➛ChromaTech Customer Queries Record➛Assignment group➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user_group","column_name":"manager","choices":[{"order":0.0}],"usedInstances":{"e224e007-be4c-43c9-91d1-077bbcf0147d":["approval_conditions"]}},{"name":"Created_1.current.product","label":"Trigger - Record Created➛ChromaTech Customer Queries Record➛Product","reference":"x_1864306_chroma_0_chromatech_sold_products","reference_display":"ChromaTech Sold Products","type":"reference","base_type":"reference","parent_table_name":"x_1864306_chroma_0_chromatech_customer_queries","column_name":"product","usedInstances":{}},{"name":"Created_1.current.product.product_type","label":"Trigger - Record Created➛ChromaTech Customer Queries Record➛Product➛Product Type","reference":"","reference_display":"Product Type","type":"choice","base_type":"choice","parent_table_name":"x_1864306_chroma_0_chromatech_sold_products","column_name":"product_type","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Air Conditioners","used":false,"image":"","reference":false,"rawLabel":"Air Conditioners","selected":false,"missing":false,"value":"Air Conditioners","parameters":{"name":"x_1864306_chroma_0_chromatech_sold_products","dependent_values":[""]}},{"label":"Ceiling Fans","used":false,"image":"","reference":false,"rawLabel":"Ceiling Fans","selected":false,"missing":false,"value":"Ceiling Fans","parameters":{"name":"x_1864306_chroma_0_chromatech_sold_products","dependent_values":[""]}},{"label":"Coolers","used":false,"image":"","reference":false,"rawLabel":"Coolers","selected":false,"missing":false,"value":"Coolers","parameters":{"name":"x_1864306_chroma_0_chromatech_sold_products","dependent_values":[""]}}],"usedInstances":{"367ff814-22d5-44f4-a74c-9a285574123b":["condition"],"a2d1c55d-05d8-4e99-bcfa-32cb8af4f24a":["condition"],"bcc12503-c440-47ec-a387-ab0aaafceeb4":["condition"],"2167aa78-9729-45ed-be22-f66acf591a71":["condition"],"85703a6d-760d-412b-ac85-ba4da6966ee6":["condition"]}},{"name":"e224e007-be4c-43c9-91d1-077bbcf0147d.approval_state","label":"2 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7cfb5832-be39-4d63-b685-4177ddfee603.record","label":"1 - Update Record➛ChromaTech Customer Queries Record","reference":"x_1864306_chroma_0_chromatech_customer_queries","reference_display":"ChromaTech Customer Queries","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Copy of Copy of Chroma Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>453a5a1b83aaf694a7dca9e0deaad3c5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Copy of Copy of Chroma Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_hub_flow_453a5a1b83aaf694a7dca9e0deaad3c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2026-01-25 06:12:09">0a3ada1b83aaf694a7dca9e0deaad379</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=453a5a1b83aaf694a7dca9e0deaad3c5^sys_idNOT IN853a5a1b83aaf694a7dca9e0deaad3c7"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>453a5a1b83aaf694a7dca9e0deaad3c5</id>
+        <name>Copy of Copy of Chroma Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:05</sys_created_on>
+        <sys_id>853a5a1b83aaf694a7dca9e0deaad3c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:05</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=853a5a1b83aaf694a7dca9e0deaad3c7"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=453a5a1b83aaf694a7dca9e0deaad3c5^sys_idNOT IN093a5a1b83aaf694a7dca9e0deaad3d3,093a5a1b83aaf694a7dca9e0deaad3da"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</model>
+        <model_id>453a5a1b83aaf694a7dca9e0deaad3c5</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_453a5a1b83aaf694a7dca9e0deaad3c5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:05</sys_created_on>
+        <sys_id>093a5a1b83aaf694a7dca9e0deaad3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=093a5a1b83aaf694a7dca9e0deaad3d3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</model>
+        <model_id>453a5a1b83aaf694a7dca9e0deaad3c5</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_453a5a1b83aaf694a7dca9e0deaad3c5</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>093a5a1b83aaf694a7dca9e0deaad3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=093a5a1b83aaf694a7dca9e0deaad3da"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=453a5a1b83aaf694a7dca9e0deaad3c5^sys_idNOT IN553a9a1b83aaf694a7dca9e0deaad382"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>553a9a1b83aaf694a7dca9e0deaad382</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuviat62TRQNsN1jH2z4EqUBRpE2UJl2JUtZd5N871MWWdXHsWNk6T7smqeGZwzNnyDx8NznyCTevzDnyOTF7JhOKhALx+WZNYFjpYU+glZ5bIREgJcONeaXCmPRMGsrVnKzWHClYTBGPYFCGAQnNK7tnJojH5H4T3QYQCb5Pw+QxzXwafn/z7PGw71pDDy8hIPKs/D+K4KWH40jJFQm9f2ISMhLBhwGLYMvNH/n303TxHBYb03yx8WW7GC8ZD0IizKuHx565RiGAUBrg98oU0ygxxWjiEAu7tus4luWM+7Y/dH3bCVxELAsCVhmrZKUaiNtRQr4pIgISbNmqcRoSFNwJvtmuWMKRZPyt0LeI/QvRx5ZeRwlgxySb2/70cnayYbyUDJO7tWJSZCMZzmxS8nglPmf4Na+EopirglcYiSOIR9YasgaRI6L3S/k0Kzb8yESaXT7JJUZ8+wspFTI/VnAUQDhlHKj3Mm4iGYcp+tnN9G527f35YT797WbmzW7u57Pb6fzm2nxO84KT1xEzhDkWL0vneSuGj4xwfYAiXvmApmdGOGRr9QErlhTafO7t9D6VImApKzXN42Iq2td8kf0h0VtWq+xxacdC+n/dfKnrORs8TbfDIUIBQS269WlJt+XMG6CpBhLK2R1ScD5yjIT7lvU/iTi3rtdq+AkJFXlKeigIvBJLUPIQWKcoA8Kvd/vBOFssQPZMrGMVvSjqLLfnFxUcxgI+8LbnUddxStuWv08sAjQPUIUFNzlg+imPOIuFIYWB4xBIUQacq1FEN1JUWgv0doUWObP0nnCCVUkM9GtU/vU7iyImFiX0283TkfrufFOGUJjqOZs+dlnEddKTSj6VYj65km2bUp9QxxrpOrYt16e2NbIGiAauZWGnVMl1MK0oVUUSb1LRp9VzlIqRH3H6VYpz8Fa5Go7SbrIv/IIELZHcNqbdQLM7guZoaBX7c0/yv60ss+HrfXUeSq3j3o+CBMEXQZHjMb39CAekXD6Bs77C/agMySKUsQiqLqRjGgz+3VvRke/5CP99eNvdCuOn/Nh+vjQP3NFeCBeJTQfu51Lbn5A+scD0XPA7fzCZ+Bg5lI6GI+LYFffbwWjE9i5c74VjT5p00+aAjcpNmgR/gvedAbDmgycDPN8Bc2E2+l829z6c7mlJhAdQQ49rL6sZ3oKzgBRz3VZ7betkV9/nVjwdT/DAHo3wCF4tUPG0T3xk950BmoyG7nhQqfgalEMwVQMzP+QtE22iFEiLG3zNpi7rcf6Wso2IUrodnd6l0/Uo26DUL/WRGKmhyNDQdBq3u4XGPYHul75mO+vaUi1r/Rq2/hXG97bWt7vPUvzSAKfL15OA6/0x1LRAubTrREUkyT7rZz+pSH88mFC32WLopMlidmDaYV789eJIKSStomq6ZxxbekljBbdeDF5RTBWZlG8MB640XZFid06K83akuGdfo4pabH1HvgbsO2ph6b3i9X1MCuJJ2ujTjBr5nwhJYPgbQy0JkMnhpgxbGXrfLjtHduWtNTIYNvIbS3c9StNcTftaGjBhhD8k8bdpVBUpdPsCJsEIDQZuy314Un0BNwF6Ae/Ft62TJZI0Ke5g7zotbjVmY/cqVdC+Io7sS51m3dyczsu6sT29lPX5jefQ+70BxYW2lMf/AN1DdFhsHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=453a5a1b83aaf694a7dca9e0deaad3c5^sys_idNOT IN153a9a1b83aaf694a7dca9e0deaad37a,193a9a1b83aaf694a7dca9e0deaad37e,553a9a1b83aaf694a7dca9e0deaad37b,593a9a1b83aaf694a7dca9e0deaad37f,953a9a1b83aaf694a7dca9e0deaad37c,d13a9a1b83aaf694a7dca9e0deaad32b,d13a9a1b83aaf694a7dca9e0deaad379,d53a9a1b83aaf694a7dca9e0deaad37d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>153a9a1b83aaf694a7dca9e0deaad37a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>1065c522-a5f4-448b-86d4-31b48648593d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXW/aMBT9K8jPCCWEIsrbBEKq1LVbi/rStZaxL2DJiTN/UBjiv+8mcQJjrKJTH1ZpPOV++pzDPY9bIgUZkh6IKL6M+zyJk6QbRd1BL571k1ncFQkDiEmbZCwF7DTAtREYr5jyRWK7HRlgDgSNO9wbA5nb7bAupM0V2zyENszwpVQC62T4+NQmOTO40YEhw+1R6VxIis1AYetdjekYo9vkRSw09yniorJOXofJcai0rsZYwaECThy1CawdZAIQyJwpC22Sskwwp82GDJ3xmEDS4jZTm6ZjKTNXEU3Z2sof+HIvKvrmgMx4EKEJaRCoSs/HzLF73MydN41eWnKwlSYC5swrNzrMVQ23uZM6q0Ycm6l6WiufZjeVIqRZcPB/eIsgIC94FsgrWvP7pX65q0FOZFZKEigqzZlqIuackTPvCjhbAgpKjVOW5zJb0NzolSyHEUraWSgMOnOlX/BNKxdZh/ECdwdVZZ0J5sdl+oEZWZD4jGtweNcmdmNHilm7p4Ia0u++QFIRCxRoqUIpAS0voRjmRubuEz61ggB81w5HH3VfvTDYH1R56/bg6BEc0mPqm4+iRFQRiGdprQdqHdqhqlxlrS9GLwxY+7sl/m7J21x0BsfaRRMJStgTpIOLHKSI3gGtRPjVSNNQbD2EYuOldzNT3I/K339L/buWml28dm78cn9dBzv3tlrTeNDvJVGf8qXRKaNR+HDAl5R763QKBoGCkXDCUaOyeYrNrVFobn1tmt/mnDOo1M6ZlidymlptnuPc9eFs66YqBNNcvJtnBh/JLYHGh7fLn0zy9BMYTZFrbgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=153a9a1b83aaf694a7dca9e0deaad37a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>193a9a1b83aaf694a7dca9e0deaad37e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>b8144dda-eb5a-4ec8-848e-e33f19395cf5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/iMBD8K8jPCCWEIsrbCYRUqdfetRUvvcoy9gKWnDjnDwqH+O+3SZyAKGqp1BdUnvDurDMz7JDnLZGCDEkPRBRfx32exEnSjaLuoBfP+sks7oqEAcSkTTKWAiINcG0EnldM+aKw3Y4MMAeCxh3ujYHM7XbYF9Lmim2mAYYVvpRKYJ8Mn1/aJGcGb3RgyHB71DqXkmIzUAh9qDkdc3SbvDgLzX2KvKisi7dhchw6rZsxdnCooBNHbQJrB5kAJDJnykKbpCwTzGmzIUNnPBZQtLjP1KZBLGXmKqEpW1v5D5/ciwrcHFAZDyY0RxoMqsrzMXPsEW/mzpvGLy052MoTAXPmlRsd1irAfe6kzqoRx2aqntbKp9ld5QhpLjj4PbxFEpAXOgvmlaz541K/PtQkJzIrLQkSleZMNSfmnJEz7wo6WwIKSo9TlucyW9Dc6JUsh5FK2lkoPHTmSr/iM61cZB3GC94ddJV1Jlgfl+UpM7IQ8ROvweFdm9iNHSlm7V4Kekj/+oJJJSxIoKULpQW03IRimBuZux/4qBUE4rt2WPrZ1Xsbxq/3C3Vw537x1zQe9HtJ1Kd8aXTKaBS+OOBLyr11OgWDRMFItOhNIkYl+AnBrVEAt3434M+F5QwpdVieyhU5LS3k5U3t9nC2dVc1Qlquviwtg0tKS5Bx8XH5KCRR992/4YNNKnNhDwIirfVArcNA/PFRlIibrPXL6IUBeyIOH6A/l4czWNd5mEhQwp6QUYcBUqTpgFayjgIRmq1paDavkC9LRdyPys8FZePbvEle/gMEnOFQQAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=193a9a1b83aaf694a7dca9e0deaad37e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>bcc12503-c440-47ec-a387-ab0aaafceeb4</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>553a9a1b83aaf694a7dca9e0deaad37b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>995e9c4f-7174-42b0-bb57-6a3221e1f697</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lcrPUZU0pbc31AppJRa0gHihKJrak9aSc1nbAbpV/30njhMqQGyReKm2T/Xccs54zvhhx6RgMzZEEUbTaMTjKI4HYTiYDKPVKF5FAxEDYsQClkOGFKmRF1rQ+QlUVRt2u7lGsCiSqM8rrTG3+z35hTSlgu29DyML30glyM9mD48BK0FTRYuazXZvXMdCUrBCRaE3Laa3GO22rM+i4FVGuBLZGi995sJ7ej8W5KGkGk4UBgxfLOYCCUgKymDAMsgF2EJv2czqigxEWlznattFbGRuG6IZvBj5h748DOu4FIkZ903ojolvUGNOF2DhlipzW+muX4XkaJqeCEyhUnZ+aGsCrksri7xJsbBSbXahqiy/ajrCugIH91EZAoFlzbNG3tBKbzfF800L8kLmriWeoio4qO4E1mq5qmwNZ8dQoetxBmUp83VS6uJJumSCkvXXig79VBXP9E0j13kfeI27T12F/gXZF858D1rWJH5SGUreB8xszVyBMa9UqIfJ76pG0hDzFBLXBdeCxE1Cncy1LO05feoJPfB94Id+dfbZhPHp60Ad1Hwd/JckmoyGcThK+EYXGSSh/2ORbxJeGVtkqAkoakkteqeIuQu+o+De3Af3fnXBXxPLEVRasdy5EfmYmtfLO9vlYW7vqnF4tZx9m1omp6QWT+Pk5fIvkYSDT9fwwSQ5XZgDgRAIQuhYrnVRlcsqDGOxW7ZCWLLZkp1L3ZsXuZA1O1JArYdccgm5WbJg2RRzkRinIh6fjSfxdDSGaAhjwWGKoUAAEQ+mLpzY05Y/Mv6DZ+okMH9tNxxxg+1uuJCohPngStvFgBk1wWLSXPGb5eCdvXvv7J7Tb9sQ0Sh0vxPaE//Nq/r4Fw+CBj5MCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=553a9a1b83aaf694a7dca9e0deaad37b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>798bc650-7013-4fb8-9c3e-69202996da74</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>593a9a1b83aaf694a7dca9e0deaad37f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>4c166f34-7430-4312-bfb6-94d3d6ad0a18</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPCCWEIsrbBEKa1LVaW/HSdZaxL+DJiTN/UBjiv+8mcQKCqgOpL2g84fvlcw734JctkYIMSQ9EFN/GfZ7ESdKNou6gF8/6ySzuioQBxKRNMpYCVhrg2gg8r5jyRWC7HRlgDgSNO9wbA5nb7TAvpM0V20xDGUb4UiqBeTJ8eW2TnBmc6MCQ4fYodS4kxWagsPSxxnSM0W3y4iw09yniorIO3oXOcci0vo4xg00FnDhqE1g7yAQgkDlTFtokZZlgTpsNGTrjMYCkxUOmNk3FUmauIpqytZV/8OZeVNTNAZnxIEJzpEGgKjwfM8eecDJ33jR6acnBVpoImDOv3OgwVhU85E7qrGpxbKbqbq18mt1XipBmwMHv4S2CgLzgWSCvaM2flvrtsQY5kVkpSaCoNGeqOTHnjJx5V8DZElBQapyyPJfZguZGr2TZjFDSzkLhoTNX+g3vtHKRdRgvcHdQVdaZYHxchqfMyILENxyDzbs2sRs7UszaPRXUkP72BZKKWKBASxVKCWi5CUUzNzJ3X/CqFQTgu3ZY+tnNRxvGb/cLdTBzv/hrGg/6vSTqU740OmU0Cl8c8CXl3jqdgkGgYCRKdOKIUVn8jMWtUShufW+KLzPLGVRqszyXK/I+teCXk9jdYW/rvkoEt9x8mlsG1+SWQOPq7fIvk0TdD/+GDzap9IU9MIi01gO1Dg3xw0dRIkZKWxA/ESqSZaoKGvgFHJ+PU4Nc3H+ZZ85gVntmIkEJ+w7V2jCQInAHtKJ+ZJqQbE1DsnlmPs05cT8qP1fkn//mtXn9Cz58zkpkCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=593a9a1b83aaf694a7dca9e0deaad37f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>2167aa78-9729-45ed-be22-f66acf591a71</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>953a9a1b83aaf694a7dca9e0deaad37c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>6d9374e9-b37f-454b-9df4-12091ceced1a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTWvjMBD9K0FnE+w4dT5uS0JhoduybemlKWYiTRKBbHkluW025L/v2Jad0JZuCj1s2Zyi+fJ7o3mj+x2Tgk3ZEEUYTaKEx1EcD8JwMB5GyyReRgMRA2LEApZDhhRpkGsj6PwIqqwMu93MIDgUadTnpTGYu/2e/ELaQsH2zoeRhW+kEuRn0/uHgBVgqKJDw6a7F65TISlYoqLQ6xbTS4xuW1RnoXmZEa5UtsYLnzn3nt73OXkoqYIThQHDZ4e5QAKyAmUxYBnkApw2WzZ1piQDkRZXudp2ERuZu4ZoBs9W/qYvD8MqboXEjPsmdMfUN6gxr+bg4IYqc1earl9acrRNTwSuoFRudmxrAq4KJ3XepDhYqjZbqzLLL5uOsK7A0X2UlkBgUfGskDe0Vjcb/XTdgjyXed0ST1FpDqo7gXNGLktXwdkxVFj3OIOikPk6LYx+lHUyQcn6a0WH/krpJ/qmleu8D7zC3aeuQv+c7PPafAdGViR+UBlK3gfMbu1MgbUHKtTD9FdZIWmIeQpp3YW6BWk9CVUyN7Jw3+hTj+iB7wM/9Muz9yaMTw4DdVTzMPjPaTROhnGYpHxjdAZp6P845JuUl9bpDA0BRSOpRa8UMauDbym4N/PBvZ9d8MfEcgKVViy39Yi8Tc3r5ZXt4ji3d9k4vFrOPk0t46+kFk/jy8vlbyIJB++u4aNJqnVhjwRCIAhhzXJtdFksyjCMxW7RCmHBpgs201qhsb1KB7nkEnK7YMGiKVJHDCHBOJ6MxvEkGUE0hJHgMMFQIICIz0Z1OLGm7X5i/BvP0z+N9WO74IQba3fBuUQl7BtX2C4CzIi8w7S50hfLwDt7d97ZPZ+fthGiJKx/X2gv/Dev6MMfd7n6pDwKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=953a9a1b83aaf694a7dca9e0deaad37c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>d13a9a1b83aaf694a7dca9e0deaad32b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>7cfb5832-be39-4d63-b685-4177ddfee603</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5WfoyppSmn7NrVCm8RAA8TLCpFj37TWnDj4A+iq/vfdOO6HOoaKxMOY1qf6+lznnJtz4u8rIjgZk7jH42SUDFiapGkvjnvDfpIP0jzp8ZQCAIlIRUtA5COVDgyu/R8sCGMcZMZSCzMXxym/gKd7aoyYVyVUNptr5ep2ZzUjXJha0uWMjGdkstCqpDfAFp3PIGsO5seMRLP2ZI8YFUk/T5L+MD3pnSJFesoZHUHMgVKenhYebpYmE/xI/Pqe1rVW+IiWUqVsR8MDSrLAUVXgd/tPimMLIbmGioy/30WkphpfqQVNxquDrWM9IWkOEqFnAiQ3L5jELutmbaHEwVjIWtO09fPQfBM2O7dhU2nekEriOCLwbKHiyH5cUGkgIiWtOLVKL8nYaocFDZRfVnK5RSxEZfFY0mCfjfiJBJJB7H8NugCUyaBFbJdZeHdtuZhSS6/xfGadDlC2UIKhKD8gDgV10k72ay3gsrZCVW2LpbncdCvpyuqiHQ/ZHrDxGVacQRJQN2ob/q244nqhnq42JM9E5ScThErFqNyuqLVa5M42dFYEJHiDlugIUc2zxhbCNyOVsjuXuOgWUj3hMxs3dylreHdxtrR7hvWpL99SLRoRX/EYbF5HjSEnEhOwk4IzzB5cw6QVFiRkfgp+BJm3RdPMtKjtJ3zUIwTi6yh8gvrwqt2Snbs0MLTI3idotZqgC9DjWdJlTuOs7Hr9e5jfnIAjKG0ScLXhdMgxJIAr5vwLEfzA/tOw0/ky3ff+e1m//9/0f7Hp85PXHMZGO0Ptnbkz/nOWDAf9NB5kzF83WRz+WLx3MuaMVSVoJApa+O/xQSL2LqlJAHe+bcFvC8sRUjZhufEWeVna5sY4rJ3v93Yu2o2QlpN3S8vwI6UlyPjwcflTSO5+AWOArf+eCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d13a9a1b83aaf694a7dca9e0deaad32b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>d13a9a1b83aaf694a7dca9e0deaad379</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>e224e007-be4c-43c9-91d1-077bbcf0147d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/aOhT+V5CfKdchkIa+VaBKm3Y33bbbS6kiY5+Ap5AwJ9nKRfzvO7GdHwstgzsqtVd9QficY+c7n78Px9xtiBTkgsDAc4f4cR661Ok71AfP9/mIMu573nDgki6J2RKwkq1WKvnOokABS5MYEzjIiwx+FTJdRWz9pY7whYyEgphc3N13yYopXCUDRS42rdShMCI2gwhLLy2OznWJ40mA2XpVJNJMyXhuxx/sMjdlMFGigNXvEnjIIBaAeEIWpdAlSxYLliVqXUVwafEpjurAQsaZaXjJHlL5Lz7P8WhRGAK2yC0b1TCwTJlwOGEZQyQ5z3JVEZdIDqkhR0DI8igbN2Om4NMqk9iknpKxWVTOTqJ8GX80jJBqgcbG5CmCgFXRaQHd9hHeLJIf1yXKKxlrUmwySjiLqhHLkLpZnhV4NiSXty2WTWSHZ4hgiU8MlrhPGAmKzZL6KQh62ZtHOOiFUfID0aVyHvcYLzrs4Q6w3hXGJzr8hSlZtPs3LoOTi8d9juW3HN4VOvL6M29EfXEmQjo7G/ju8IxxoGfgOUMYCo8PHZdsuyRdp+OIpWlNFO5Q8C0v2jS0WYICw3ExhSu5yi4R1HewXGy71kXUCfswGvXpzKHUpdQfcuq7MHPPvXOXCf8RkYYSItEwUZnYNVMjc5ypDkC1Y6orC+spuNZSehjool9tped3PprEya3lU/qavIUP/xNrPY9jjle/oeA3FuB7xQaNg+Rrkqt4jwOChUy1Mp50QqPiOEccALJ0xHuDsm2INvj/4gf3zQ//fz+c+/ukxmktKQUchdEwwmYzxs3PQAROj+cKacq22xO8ZB0AqVT/dYmpjdHqXSQ813shRUvwE5vpvJvUiqf7FW90cYjg3f6b3F+k3Plwn7bCUS0lkSNJqO6m4KfEYJ+SiymJkximpDslRVVQaEuHsQIRVgkd22y2WxPJFbMLOI1hPVuwdaorU74AkUcm+ksk0OK38VP47QBOSr9NcuhMDCm7NJXXmBKn4UXunDU3tkCv9NetbJ45w5OdOYPXdOL86e3m+S4tQfVajw7DH4pnuJUM9uoPGmKrXqx4EgtZdJA27GkuB5Bew1fgWXoZrz/fPXJG9RA59qr5mqskX/VQYGwOaru933XTaRY9zpAHEFIdgOij9HcEWWPWfzzYSU1T1n9X2KQ15OBUR+Irewd8mY48vflmfO/LFq+1Zdis7fYQOL43cKkX8IVKliyg9ksGfBHwHK8+S1CIDJTUimo5a6yLb7G4M7bFnX+q4uMcc0AXpWNubRutrqxH9PCxC5Ke1rogOUceVsYsj3rjzRkvxhn3PwFVwetQdBYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d13a9a1b83aaf694a7dca9e0deaad379"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>85703a6d-760d-412b-ac85-ba4da6966ee6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>d53a9a1b83aaf694a7dca9e0deaad37d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>9eec2dee-a311-4c11-a0fc-a0d809ab53a4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW/iMBD9K8jnCCWEAuG2AiGt1G21bdVLqaLBHsCS42Rtpy2L+O87SZwUtVWXSj1stZzwfOW955nx3Z5JwaZsiCKMkmjE4yiOB2E4mAyj1SheRQMRA2LEAqYhQ4o0yHMj6PwAqqwM+/3MIDgUadTnpTGo3eFAfiFtoWB368PIwrdSCfKz6d19wAowVNGhYdP9C9epkBSsUFHoVYvpJUa3K6qzyHmZEa5UtsZznzn3nt73OXkoqYIThQHDJ4daIAFZg7IYsAy0AJebHZs6U5KBSItLrXZdxFZq1xDN4MnK3/TlYVjFrZGYcS9Cd0y9QI15PQcH11SZu9J0euWSo200EbiGUrnZsa0JuCyczHWT4mCl2uxclZm+aBRhXYGj+ygtgcCi4lkhb2itr7f541ULciF1LYmnqHIOqjuBc0auSlfB2TNUWGucQVFIvUkLkz/IOpmgZP2NokN/rfJH+qaVG90HXuHuk6rQX5B9XptvwciKxA8qQ8mHgNmdnSmw9pkKaZj+KiskDTFPIa1VqCVI606okrmRhftGn3pAD/wQ+KZfnb3XYTx5bqijms+N/5RGk9EwDkcp35o8gzT0fxzybcpL6/IMDQFFI0miVxMxq4NvKLg388G9n13wx4blBCrtsNzULfI2NT8vr2znx7m9i8bhp+Xs06Zl8pWmxdP48uPytyEJB++u4aNOqufCHg0IgSCENcuNyctiWYZhLPbLdhCWbLpkM5SK+PcWoHvVLGjJJWi7ZMGyKVRHgRjjOE7GkzgZjSEawlhwSDAUCCDiJKnDiTlt+BPj33ii/nm8H9sJJ9xcuxMWEpWwb1xluxAwIwEcps3VvlgK3tm79c7uGf20zRCNwvr3hfbDf/Oa3v8BAa0S5kQKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d53a9a1b83aaf694a7dca9e0deaad37d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=453a5a1b83aaf694a7dca9e0deaad3c5^sys_idNOT IN153a9a1b83aaf694a7dca9e0deaad328,193a9a1b83aaf694a7dca9e0deaad325,513a9a1b83aaf694a7dca9e0deaad31f,513a9a1b83aaf694a7dca9e0deaad322,993a9a1b83aaf694a7dca9e0deaad329,9d3a9a1b83aaf694a7dca9e0deaad326,d53a9a1b83aaf694a7dca9e0deaad323"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9eb8de0583e2b654a7dca9e0deaad35b</block>
+        <comment/>
+        <connected_to>27cbde27-e32f-4179-87c9-99de43632967</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>153a9a1b83aaf694a7dca9e0deaad328</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>798bc650-7013-4fb8-9c3e-69202996da74</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e8bfc28183a2b654a7dca9e0deaad382</block>
+        <comment/>
+        <connected_to>bcc12503-c440-47ec-a387-ab0aaafceeb4</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>193a9a1b83aaf694a7dca9e0deaad325</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>85703a6d-760d-412b-ac85-ba4da6966ee6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0bPxtjOWra8lZRAoVthLX3ZirmW5ERMljx9JM1M/vuubDkJXbd1tI97SnQk3XvO0T24J9q7zjt7py+sFStF5l8eUiJUwPB/TxS0nMwJ1YoJJ7SqBiAlG5A+bFw1SWc089QlbtfxRNhkwYUUapUsQVk8yYTtJOzuX3yBroVkhkcuHRjs6Lgh8/7JlmBYr8mhKT7Qgs7K81mZ5+X7d0V9PquLks2AQ4kFJdRc4tHFJCK5HpD0t+oCM8StM8grrq9jldsJ1IYFVkWeEv7ouGIc+TQgLU9JC4qB02Z3QAwHdqPkEVgL5bAcCYcfrfiBDcuzs3Cw4SiR8nHzsKyikSPcXIIDpII+ehOP0rUWlNvRHMYb8NItTrHxwE0XpI5XHNRyuq2lb9Wn0RFyKDC9GyLeIgneBaWBetTR3K719vPEcinU4ErclJqCPKzAoXe1d4FPT7jkLRaqWug6dLTCsdiI4TJyabOVxEXWSL3FpmE2M6CBeIbGQrZE/HKA78GIoOIjlsHLI80arKDVMMdYDm3iZJ8Su7MLCdYeRaK71XcfKI6So7hq9CdcoUZ07gI7b3jUsU9/jcVJIvp+gW/tOKuKjHqDrrgsTvz0W4V52u+/+jyfsT/H5ZXV3jRLxXNZeiZF/xig8i8BCq/3wvzkef4/QK8OkLDVOPZR29D8DfPzEMIy9jx4TYVFancBu5q+PmFjh8Ml6Cm01eZbEHXE9j8BOu0wdccGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">76754c0c83267e14a7dca9e0deaad3ba</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>513a9a1b83aaf694a7dca9e0deaad31f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>27cbde27-e32f-4179-87c9-99de43632967</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8aMRT8K5HPsPJ+AIVbRBSpUtNITZRLG63e2l6w6rW3tjeEIv57n/cDUEFqo+bYGx6/9zwzHi87YhpfN949mmvn5EqTxdfnEZE6YPh7RzRUgiwIM5pLL40mI/ICqgnYbieSJBOUzsaFyNg4S9l8PI95PKazWVGwksbZjEdQ19ZgT+48eLHff2soTXmHCo7zuHS1gu3TO49la6m4Fb2kGiwq8cKSxe63Lcnx1DlMyklMJyxNpmlCafIhi4tpWsQJT0FkUxyooBAKS5cnXlywx2/rADlvpV71609968MAGssDlYSOiHj1QnOkvChBOTEiFWgO3tgtWXjbIGAF8HuttoeKtdQep5FQ++rkTxEmURoqS4G6mOh2D8u897iDyxvwgFQa5hvbl7K1kUy4zhEuSmiUX55iXcF93apsWzwUaug2qqn0584MchgwXCkijUMSog5KA/deSPmwNpsvA8tbqVtX+k1lGKjDCjx6VzQ+8NkRoUSFg/IKLxwdzcOty7YZuVTRSuEiKpXZ4KEh1xGwQDxCYyG6RfymhZ/AyqDiDsdgM2bB5Y5ZWQ/a2sPJfkTc1i0VOHfUiObmP5rAsFPca8s7e0JLO+gaD34RvYz96PxF5S1wfFZ3oGEl7FUfZXf+Qi5UvC3sJYUynrP4ctghvRT2qy7D55Ef+L8l9/Efct8jfxX8yeR/7v8594FmAU6yvP3247jw6XnH4D+HgHeHHsxm0iG3x4B9HP5xwsYWEyXZKbQx9ntQdcT2vwD3FQgIuwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2cbfc28183a2b654a7dca9e0deaad37b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>513a9a1b83aaf694a7dca9e0deaad322</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>bcc12503-c440-47ec-a387-ab0aaafceeb4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0bPxvijCWveQkqh0K2wlr5sxVxLciImS54kJ81M/vuu/JWwZXRhfdxToqP7ce7RPbglunF14+yTXlor1oosvryERCiP4f+WKKg4WRCqFRNOaJV3QEi2IBt/cVcGtdGsoS5w+5oHwgZLYYLVGM+NxWgmbC1h/3xREt0IyQwfONVgsLPjhizaX64Ew5plDGVyTROapfMsjeP0w1VSzLMiSVkGHDIsKKHgEkOnPsF9h4R/nNKzQ9w6I9R6ON8PVR5HUBvmWSVxSPir44px5FOCtDwkFSgGTpv9hBgO7EHJI7ARymE54oNfrfiBDdPZzAeWHEekvL+cjvkgZg+XN+AAqaCWjRlC6UYLym0vDuMlNNKtTrE+4KH2o/YpDgo5ZmvZVOpTrwiZCoxvh0hjkQSv/aSe+jBH+bjRu88jy1uhOlWGS6kpyOkEDrUrGuf5tIRLXmGhvIK6RkVzXI2t6JKRSxWtJR6iUuodNvU7GgH1xCMUFqJbxG86+BmM8FN8xDKY3NMswAqad/uM5VAmTg4hsXu7kmDtcUhUN//eeIr9yMNwea+PT6FG1G6Jnbd8mOMQ/m6PE2e07Qrf2nGWJxFtDKriomHrx9/c79Ph8LWJ44y9bZt3qHiZp65hVs6SeHbeU1fzc54646YLjZS+YST/in/poziO/xvpn40kbN6v/zBb1/wdffTiTdP3nLSmwiK1J4/djV8jf7HH5RL0FNpp880PdcQOPwEU62nZ1wYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9ab8de0583e2b654a7dca9e0deaad35e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>798bc650-7013-4fb8-9c3e-69202996da74</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>993a9a1b83aaf694a7dca9e0deaad329</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>fd721171-b98f-4c86-abbb-51886e70a72a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d2b8de0583e2b654a7dca9e0deaad359</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>9d3a9a1b83aaf694a7dca9e0deaad326</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>bc765bc9-b974-4bd8-8b24-93d7eb16edda</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e8bfc28183a2b654a7dca9e0deaad37f</block>
+        <comment/>
+        <connected_to>bcc12503-c440-47ec-a387-ab0aaafceeb4</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Copy of Chroma Flow">453a5a1b83aaf694a7dca9e0deaad3c5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>27cbde27-e32f-4179-87c9-99de43632967</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>d53a9a1b83aaf694a7dca9e0deaad323</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <ui_id>2167aa78-9729-45ed-be22-f66acf591a71</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxtjOWra+lZRCoVthLX3ZirmW5ERMljx9JM1M/vuuLDkJXcu6rY97SnR0dXXO0T14INq73jt7p8+tFUtFzr48ZESogOH/gSjoODkjVCsmnNCqHoGMrEH6sHHVznqjmadu5rY9nwk7W2gtubFYxITtJWzvX1NLV0IywxODHgze47ghZ8OTLcGwVVtAW36gJZ1Xp/OqKKr378rmdN6UFZsDhwobSmi4xNLFRH12PSLZi5oCKcStM0It0/o6dbmdQG1YYFUWGeGPjivGkU8L0vKMdKAYOG22e8RwYDdKHoCVUA7bkVD8aMUPvLA6OQmFLUeJlMfN/bJOHka4vQAHSAUt9CaV0pUWlNtoDuMteOkWx1gsuOmD1HjEQSOn01r6Tn2KjpB9g+nJEPEWSfA+KA3Uk472dqU3nyeWl0KNrqRNqSnI/Qocetd4F/gMhEveYaO6g75HR2uciLUYDyOXLl9KXOSt1Bu8NExkDjQQz9FYyC8RvxjhezAiqPiIbfBwpNmAFbQepxfboU2c7DJit3YhwdqDSHS3/u4DxSg5iaujP+EINaJ353jzmicdu+zXMBzlYBgW+NaOs7rMqTfoisvTsE+/dZin3e6rL4o5ezEkf9/oTRNUPpegZ7Lzh7GpfhOb8GavTE1RFP9j88+xEbaOw560jZe/YWoeQkTinXuvqbBI7S5gV9OXJmxscbgEPYY22nwLog7Y7iejY3jgswYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_453a5a1b83aaf694a7dca9e0deaad3c5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>813a5a1b83aaf694a7dca9e0deaad3d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_453a5a1b83aaf694a7dca9e0deaad3c5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-25 13:12:06</sys_created_on>
+        <sys_id>d13a5a1b83aaf694a7dca9e0deaad3de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-25 13:12:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=453a5a1b83aaf694a7dca9e0deaad3c5"/>
+</record_update>

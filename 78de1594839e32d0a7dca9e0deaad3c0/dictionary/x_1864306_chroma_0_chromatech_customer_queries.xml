@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7708219883de32d0a7dca9e0deaad3ba" extends="task" label="ChromaTech Customer Queries" max_length="40" name="x_1864306_chroma_0_chromatech_customer_queries" type="collection">
+        <element label="Requester" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <element label="VIP Query" max_length="40" name="vip" read_only="true" type="boolean"/>
+        <element choice="3" label="On Hold Reason" max_length="40" name="on_hold_reason" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Awaiting Caller" sequence="0" value="Awaiting Caller"/>
+                <element inactive_on_update="false" label="Awaiting Vendor" sequence="1" value="Awaiting Vendor"/>
+            </choice>
+        </element>
+        <element label="Place" max_length="32" name="place" reference="cmn_location" type="reference"/>
+        <element label="Email" max_length="16" name="email" type="string"/>
+        <element choice="3" label="Issue State" max_length="40" name="issue_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed" sequence="3" value="Closed"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="New"/>
+                <element inactive_on_update="false" label="On Hold" sequence="2" value="On Hold"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="In Progress"/>
+            </choice>
+        </element>
+        <element choice="3" label="Issue Category" max_length="40" name="issue_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Firmware Issue" sequence="1" value="Firmware Issue"/>
+                <element inactive_on_update="false" label="Hardware Issue" sequence="0" value="Hardware Issue"/>
+            </choice>
+        </element>
+        <element label="Phone" max_length="10" name="phone" type="string"/>
+        <element label="Product" mandatory="true" max_length="32" name="product" reference="x_1864306_chroma_0_chromatech_sold_products" type="reference"/>
+        <element label="First reported on" max_length="40" name="first_reported_on" type="glide_date_time"/>
+    </element>
+</database>

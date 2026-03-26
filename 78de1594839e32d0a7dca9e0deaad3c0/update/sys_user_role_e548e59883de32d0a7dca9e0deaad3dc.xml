@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>EuFz9vl630dWNgfGm5bRWCqyZC8OIBRrFYHlevg5W6Y=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1864306_chroma_0.chromatech_customer_queries_user</name>

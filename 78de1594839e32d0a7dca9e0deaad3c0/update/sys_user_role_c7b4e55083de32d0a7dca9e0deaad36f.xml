@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>9AxaOixGpu/ArL0cqIxtq1iw/U7jKYTeBA3StuSYRq0=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1864306_chroma_0.test_table_user</name>

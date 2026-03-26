@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>Copy Query</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition/>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint>Copy Query</hint>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Copy Query</name>
+        <onclick/>
+        <order>100</order>
+        <script><![CDATA[var newRecord = new GlideRecord('x_1864306_chroma_0_chromatech_customer_queries');
+newRecord.initialize();
+
+// Copy fields
+newRecord.requester = current.requester;
+newRecord.product = current.product;
+newRecord.description = current.description;
+newRecord.issue_category = current.issue_category;
+newRecord.issue_state = current.issue_state;
+newRecord.short_description = current.short_description;
+newRecord.approval = current.approval;
+newRecord.vip = current.vip;
+newRecord.contact_type = current.contact_type;
+newRecord.assigned_to = current.assigned_to;
+newRecord.assignment_group = current.assignment_group;
+newRecord.priority = current.priority;
+newRecord.email = current.email;
+newRecord.phone = current.phone;
+newRecord.place = current.place;
+// Add other fields as needed
+
+newRecord.insert();
+action.setRedirectURL(newRecord);]]></script>
+        <show_insert>false</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-28 20:49:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5dfdd3d883bef610a7dca9e0deaad3a6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Copy Query</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_ui_action_5dfdd3d883bef610a7dca9e0deaad3a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-28 21:01:04</sys_updated_on>
+        <table>x_1864306_chroma_0_chromatech_customer_queries</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

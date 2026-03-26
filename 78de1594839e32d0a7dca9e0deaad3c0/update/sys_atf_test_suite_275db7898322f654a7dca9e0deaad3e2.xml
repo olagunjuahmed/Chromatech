@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite">
+    <sys_atf_test_suite action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>This is the complete test for the activities in the sprint 4</description>
+        <input_filter/>
+        <name>Test Suite Sprint 4</name>
+        <parent/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test_suite</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-18 20:48:35</sys_created_on>
+        <sys_id>275db7898322f654a7dca9e0deaad3e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test Suite Sprint 4</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_atf_test_suite_275db7898322f654a7dca9e0deaad3e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-18 20:48:35</sys_updated_on>
+    </sys_atf_test_suite>
+</record_update>

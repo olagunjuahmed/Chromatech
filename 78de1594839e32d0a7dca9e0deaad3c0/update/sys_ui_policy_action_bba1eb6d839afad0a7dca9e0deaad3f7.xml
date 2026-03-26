@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>on_hold_reason</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>adeayo.akanni</sys_created_by>
+        <sys_created_on>2026-01-07 21:39:42</sys_created_on>
+        <sys_id>bba1eb6d839afad0a7dca9e0deaad3f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>on_hold_reason</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_ui_policy_action_bba1eb6d839afad0a7dca9e0deaad3f7</sys_update_name>
+        <sys_updated_by>adeayo.akanni</sys_updated_by>
+        <sys_updated_on>2026-01-07 21:39:42</sys_updated_on>
+        <table>x_1864306_chroma_0_chromatech_customer_queries</table>
+        <ui_policy display_value="If the ‘Issue state’ field is ‘On Hold,’ the ‘On Hold Reason’ field should  become visible and mandatory. ">3511a32d839afad0a7dca9e0deaad3e6</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=bba1eb6d839afad0a7dca9e0deaad3f7"/>
+</record_update>

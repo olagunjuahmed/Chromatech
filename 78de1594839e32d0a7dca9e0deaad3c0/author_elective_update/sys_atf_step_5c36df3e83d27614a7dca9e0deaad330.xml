@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="DELETE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from display_value="Open a New Form">cda55bfa83d27614a7dca9e0deaad3fb</copied_from>
+        <description>Open a new 'ChromaTech Customer Queries' form</description>
+        <display_name>Open a New Form</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes>Task5 - creating a new form to test the fields added to cCustomer queries table</notes>
+        <order>4</order>
+        <step_config display_value="Open a New Form">05317cd10b10220050192f15d6673af8</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>5c36df3e83d27614a7dca9e0deaad330</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open a New Form</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_atf_step_5c36df3e83d27614a7dca9e0deaad330</sys_update_name>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <table>x_1864306_chroma_0_chromatech_customer_queries</table>
+        <test display_value="Test for Ass3 copy copy">1c36df3e83d27614a7dca9e0deaad30c</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="DELETE" query="document_key=5c36df3e83d27614a7dca9e0deaad330"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>5c36df3e83d27614a7dca9e0deaad330</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>1836df3e83d27614a7dca9e0deaad332</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <value/>
+        <variable display_value="View">27d4e1c25320220002c6435723dc3486</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>5c36df3e83d27614a7dca9e0deaad330</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>5c36df3e83d27614a7dca9e0deaad332</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <value>record</value>
+        <variable display_value="Record path">3a662f60a3023110571967d1361e6134</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>5c36df3e83d27614a7dca9e0deaad330</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>9036df3e83d27614a7dca9e0deaad333</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <value>x_1864306_chroma_0_chromatech_customer_queries</value>
+        <variable display_value="Table">bb84ed825320220002c6435723dc3400</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>5c36df3e83d27614a7dca9e0deaad330</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>d036df3e83d27614a7dca9e0deaad332</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <value>standard_ui</value>
+        <variable display_value="Form UI">6f2a59a4e7133300b5646ea8c2f6a975</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="DELETE" query="table=var__m_atf_input_variable_05317cd10b10220050192f15d6673af8^id=5c36df3e83d27614a7dca9e0deaad330"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</application>
+        <file_path/>
+        <instance_id>01c9397ffb1f16588515f4344eefdc2e</instance_id>
+        <instance_name>dev294854</instance_name>
+        <name>sys_atf_step_5c36df3e83d27614a7dca9e0deaad330</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step"><sys_atf_step action="INSERT_OR_UPDATE"><active>true</active><callable_outputs/><copied_from display_value="Open a New Form">cda55bfa83d27614a7dca9e0deaad3fb</copied_from><description>Open a new 'ChromaTech Customer Queries' form</description><display_name>Open a New Form</display_name><inputs/><mugshots_cache_json/><notes>Task5 - creating a new form to test the fields added to cCustomer queries table</notes><order>4</order><step_config display_value="Open a New Form">05317cd10b10220050192f15d6673af8</step_config><sys_class_name>sys_atf_step</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-11 18:01:31</sys_created_on><sys_id>5c36df3e83d27614a7dca9e0deaad330</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Open a New Form</sys_name><sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope><sys_update_name>sys_atf_step_5c36df3e83d27614a7dca9e0deaad330</sys_update_name><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-11 18:01:31</sys_updated_on><table>x_1864306_chroma_0_chromatech_customer_queries</table><test display_value="Test for Ass3 copy copy">1c36df3e83d27614a7dca9e0deaad30c</test><timeout/><warning_message/></sys_atf_step><sys_variable_value action="delete_multiple" query="document_key=5c36df3e83d27614a7dca9e0deaad330"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>5c36df3e83d27614a7dca9e0deaad330</document_key><order>200</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-11 18:01:31</sys_created_on><sys_id>1836df3e83d27614a7dca9e0deaad332</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-11 18:01:31</sys_updated_on><value/><variable display_value="View">27d4e1c25320220002c6435723dc3486</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>5c36df3e83d27614a7dca9e0deaad330</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-11 18:01:31</sys_created_on><sys_id>5c36df3e83d27614a7dca9e0deaad332</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-11 18:01:31</sys_updated_on><value>record</value><variable display_value="Record path">3a662f60a3023110571967d1361e6134</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>5c36df3e83d27614a7dca9e0deaad330</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-11 18:01:31</sys_created_on><sys_id>9036df3e83d27614a7dca9e0deaad333</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-11 18:01:31</sys_updated_on><value>x_1864306_chroma_0_chromatech_customer_queries</value><variable display_value="Table">bb84ed825320220002c6435723dc3400</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>5c36df3e83d27614a7dca9e0deaad330</document_key><order>50</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-11 18:01:31</sys_created_on><sys_id>d036df3e83d27614a7dca9e0deaad332</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-11 18:01:31</sys_updated_on><value>standard_ui</value><variable display_value="Form UI">6f2a59a4e7133300b5646ea8c2f6a975</variable></sys_variable_value><sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_05317cd10b10220050192f15d6673af8^id=5c36df3e83d27614a7dca9e0deaad330"/></record_update>]]></payload>
+        <payload_hash>-1919426678</payload_hash>
+        <record_name>Open a New Form</record_name>
+        <reverted_from/>
+        <source>c405d501831eb6d0a7dca9e0deaad343</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:01:31</sys_created_on>
+        <sys_id>5036df3e83d27614a7dca9e0deaad337</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bae386bb10000001</sys_recorded_at>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:01:31</sys_updated_on>
+        <type>Test Step</type>
+        <update_guid>1036df3e5ed2761426023f6b6af83636</update_guid>
+        <update_guid_history>1036df3e5ed2761426023f6b6af83636:-1919426678</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-11 18:06:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_step">sys_atf_step</sys_db_object>
+        <sys_id>1c143837510a496ba5eee04d5d9d9fe9</sys_id>
+        <sys_metadata>5c36df3e83d27614a7dca9e0deaad330</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open a New Form</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_scope_delete display_value="">02431bca914143a8803f41ed133198c4</sys_scope_delete>
+        <sys_update_name>sys_atf_step_5c36df3e83d27614a7dca9e0deaad330</sys_update_name>
+        <sys_update_version display_value="sys_atf_step_5c36df3e83d27614a7dca9e0deaad330">5036df3e83d27614a7dca9e0deaad337</sys_update_version>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-11 18:06:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

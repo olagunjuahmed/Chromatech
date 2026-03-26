@@ -1,80 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_choice action="INSERT_OR_UPDATE" field="contact_type" table="x_1864306_chroma_0_test_table" version="3">
+    <sys_choice action="INSERT_OR_UPDATE" field="priority" table="x_1864306_chroma_0_test_table" version="3">
         <sys_choice_set action="INSERT_OR_UPDATE">
-            <element>contact_type</element>
+            <element>priority</element>
             <name>x_1864306_chroma_0_test_table</name>
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:25:34</sys_created_on>
-            <sys_id>b1c5e55c839e32d0a7dca9e0deaad374</sys_id>
+            <sys_created_on>2026-01-03 15:28:35</sys_created_on>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>contact_type</sys_name>
+            <sys_name>priority</sys_name>
             <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
             <sys_policy/>
             <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
-            <sys_update_name>sys_choice_x_1864306_chroma_0_test_table_contact_type</sys_update_name>
+            <sys_update_name>sys_choice_x_1864306_chroma_0_test_table_priority</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:25:34</sys_updated_on>
+            <sys_updated_on>2026-01-03 15:28:35</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>contact_type</element>
+            <element>priority</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Email</label>
+            <label>High</label>
             <language>en</language>
             <name>x_1864306_chroma_0_test_table</name>
             <sequence/>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:26:02</sys_created_on>
+            <sys_created_on>2026-01-03 15:28:35</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>24d52d1483de32d0a7dca9e0deaad394</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:26:02</sys_updated_on>
-            <value>Email</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value>1</dependent_value>
-            <element>contact_type</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Phone</label>
-            <language>en</language>
-            <name>x_1864306_chroma_0_test_table</name>
-            <sequence/>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:25:34</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>62a5291483de32d0a7dca9e0deaad360</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:25:34</sys_updated_on>
-            <value>Phone</value>
+            <sys_updated_on>2026-01-03 15:28:35</sys_updated_on>
+            <value>High</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>contact_type</element>
+            <element>priority</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Walk-In</label>
+            <label>Low</label>
             <language>en</language>
             <name>x_1864306_chroma_0_test_table</name>
             <sequence/>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:26:27</sys_created_on>
+            <sys_created_on>2026-01-03 15:28:49</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>92e5215483de32d0a7dca9e0deaad328</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:26:27</sys_updated_on>
-            <value>Walk-In</value>
+            <sys_updated_on>2026-01-03 15:28:49</sys_updated_on>
+            <value>Low</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>priority</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Medium</label>
+            <language>en</language>
+            <name>x_1864306_chroma_0_test_table</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-03 15:29:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-03 15:29:08</sys_updated_on>
+            <value>Medium</value>
         </sys_choice>
     </sys_choice>
 </record_update>

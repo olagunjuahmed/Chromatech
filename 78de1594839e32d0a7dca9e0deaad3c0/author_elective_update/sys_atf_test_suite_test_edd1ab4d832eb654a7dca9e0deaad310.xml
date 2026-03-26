@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite_test">
+    <sys_atf_test_suite_test action="DELETE">
+        <abort_on_failure>false</abort_on_failure>
+        <order/>
+        <sys_class_name>sys_atf_test_suite_test</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-18 18:38:51</sys_created_on>
+        <sys_id>edd1ab4d832eb654a7dca9e0deaad310</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>5a8845a883ea7254a7dca9e0deaad38a</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_atf_test_suite_test_edd1ab4d832eb654a7dca9e0deaad310</sys_update_name>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-18 18:38:51</sys_updated_on>
+        <test display_value="Test 4 flow designer Reject approval for Cooler">5a8845a883ea7254a7dca9e0deaad38a</test>
+        <test_suite display_value="Test Suite Sprint 4">226b45a0832e7254a7dca9e0deaad3e1</test_suite>
+    </sys_atf_test_suite_test>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</application>
+        <file_path/>
+        <instance_id>01c9397ffb1f16588515f4344eefdc2e</instance_id>
+        <instance_name>dev294854</instance_name>
+        <name>sys_atf_test_suite_test_edd1ab4d832eb654a7dca9e0deaad310</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite_test"><sys_atf_test_suite_test action="INSERT_OR_UPDATE"><abort_on_failure>false</abort_on_failure><order/><sys_class_name>sys_atf_test_suite_test</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-18 18:38:51</sys_created_on><sys_id>edd1ab4d832eb654a7dca9e0deaad310</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5a8845a883ea7254a7dca9e0deaad38a</sys_name><sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope><sys_update_name>sys_atf_test_suite_test_edd1ab4d832eb654a7dca9e0deaad310</sys_update_name><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-18 18:38:51</sys_updated_on><test display_value="Test 4 flow designer Reject approval for Cooler">5a8845a883ea7254a7dca9e0deaad38a</test><test_suite display_value="Test Suite Sprint 4">226b45a0832e7254a7dca9e0deaad3e1</test_suite></sys_atf_test_suite_test></record_update>]]></payload>
+        <payload_hash>-1819497540</payload_hash>
+        <record_name>5a8845a883ea7254a7dca9e0deaad38a</record_name>
+        <reverted_from/>
+        <source>c405d501831eb6d0a7dca9e0deaad343</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-18 18:38:51</sys_created_on>
+        <sys_id>93d1eb4d832eb654a7dca9e0deaad328</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bd2671c4f0000001</sys_recorded_at>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-18 18:38:51</sys_updated_on>
+        <type>Test Suite Test</type>
+        <update_guid>53d1eb4de72eb6540308462c156ca627</update_guid>
+        <update_guid_history>53d1eb4de72eb6540308462c156ca627:-1819497540</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-18 20:35:43</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_test_suite_test">sys_atf_test_suite_test</sys_db_object>
+        <sys_id>4d822a14f01d47ca8c5c772848e6bec9</sys_id>
+        <sys_metadata>edd1ab4d832eb654a7dca9e0deaad310</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>5a8845a883ea7254a7dca9e0deaad38a</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_scope_delete display_value="">02431bca914143a8803f41ed133198c4</sys_scope_delete>
+        <sys_update_name>sys_atf_test_suite_test_edd1ab4d832eb654a7dca9e0deaad310</sys_update_name>
+        <sys_update_version display_value="sys_atf_test_suite_test_edd1ab4d832eb654a7dca9e0deaad310">93d1eb4d832eb654a7dca9e0deaad328</sys_update_version>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-18 20:35:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

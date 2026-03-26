@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>Chromatech_Previous_Queries_Table</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+
+    // Safety check
+    if (!current.requester) {
+        return;
+    }
+
+    var gr = new GlideRecord('x_1864306_chroma_0_chromatech_customer_queries');
+    gr.addQuery('requester', current.requester);
+    gr.addQuery('sys_id', '!=', current.sys_id); // exclude current record
+    gr.query();
+
+    if (!gr.hasNext()) {
+        template.print('<p>No previous requests found.</p>');
+        return;
+    }
+
+    template.print('<table border="1" cellpadding="5" cellspacing="0">');
+    template.print('<tr>');
+    template.print('<th>Query Number</th>');
+    template.print('<th>product</th>');
+    template.print('<th>priority</th>');
+    template.print('<th>Status</th>');
+    template.print('</tr>');
+
+    while (gr.next()) {
+        template.print('<tr>');
+        template.print('<td>' + gr.number + '</td>');
+        template.print('<td>' + gr.product.getDisplayValue() + '</td>');
+        template.print('<td>' + gr.priority.getDisplayValue() + '</td>');
+        template.print('<td>' + gr.state.getDisplayValue() + '</td>');
+        template.print('</tr>');
+    }
+
+    template.print('</table>');
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-28 21:18:09</sys_created_on>
+        <sys_id>9825ab5883fef610a7dca9e0deaad3ab</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Chromatech_Previous_Queries_Table</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_script_email_9825ab5883fef610a7dca9e0deaad3ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 12:38:02</sys_updated_on>
+    </sys_script_email>
+</record_update>

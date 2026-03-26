@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="on_hold_reason" label="On Hold Reason" language="en" table="x_1864306_chroma_0_chromatech_customer_queries">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>on_hold_reason</element>
+            <help/>
+            <hint/>
+            <label>On Hold Reason</label>
+            <language>en</language>
+            <name>x_1864306_chroma_0_chromatech_customer_queries</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>ahmed.olagunju</sys_created_by>
+            <sys_created_on>2026-01-07 21:11:33</sys_created_on>
+            <sys_mod_count>5</sys_mod_count>
+            <sys_name>On Hold Reason</sys_name>
+            <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+            <sys_update_name>sys_documentation_x_1864306_chroma_0_chromatech_customer_queries_on_hold_reason_en</sys_update_name>
+            <sys_updated_by>ahmed.olagunju</sys_updated_by>
+            <sys_updated_on>2026-01-07 21:16:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

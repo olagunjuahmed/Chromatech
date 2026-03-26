@@ -1,80 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_choice action="INSERT_OR_UPDATE" field="product_type" table="x_1864306_chroma_0_chromatech_sold_products" version="3">
+    <sys_choice action="INSERT_OR_UPDATE" field="contact_type" table="x_1864306_chroma_0_test_table" version="3">
         <sys_choice_set action="INSERT_OR_UPDATE">
-            <element>product_type</element>
-            <name>x_1864306_chroma_0_chromatech_sold_products</name>
+            <element>contact_type</element>
+            <name>x_1864306_chroma_0_test_table</name>
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:54:52</sys_created_on>
-            <sys_id>0f7c6dd0831272d0a7dca9e0deaad3da</sys_id>
+            <sys_created_on>2026-01-03 15:25:34</sys_created_on>
             <sys_mod_count>0</sys_mod_count>
-            <sys_name>product_type</sys_name>
+            <sys_name>contact_type</sys_name>
             <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
             <sys_policy/>
             <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
-            <sys_update_name>sys_choice_x_1864306_chroma_0_chromatech_sold_products_product_type</sys_update_name>
+            <sys_update_name>sys_choice_x_1864306_chroma_0_test_table_contact_type</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:54:52</sys_updated_on>
+            <sys_updated_on>2026-01-03 15:25:34</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>product_type</element>
+            <element>contact_type</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Air Conditioners</label>
+            <label>Email</label>
             <language>en</language>
-            <name>x_1864306_chroma_0_chromatech_sold_products</name>
+            <name>x_1864306_chroma_0_test_table</name>
             <sequence/>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:54:52</sys_created_on>
+            <sys_created_on>2026-01-03 15:26:02</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>aa5c6dd0831272d0a7dca9e0deaad39e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:54:52</sys_updated_on>
-            <value>Air Conditioners</value>
+            <sys_updated_on>2026-01-03 15:26:02</sys_updated_on>
+            <value>Email</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>1</dependent_value>
+            <element>contact_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Phone</label>
+            <language>en</language>
+            <name>x_1864306_chroma_0_test_table</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-03 15:25:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-03 15:25:34</sys_updated_on>
+            <value>Phone</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
-            <element>product_type</element>
+            <element>contact_type</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Ceiling Fans</label>
+            <label>Walk-In</label>
             <language>en</language>
-            <name>x_1864306_chroma_0_chromatech_sold_products</name>
+            <name>x_1864306_chroma_0_test_table</name>
             <sequence/>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:56:21</sys_created_on>
+            <sys_created_on>2026-01-03 15:26:27</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>b5cc6514831272d0a7dca9e0deaad353</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:56:21</sys_updated_on>
-            <value>Ceiling Fans</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>product_type</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Coolers</label>
-            <language>en</language>
-            <name>x_1864306_chroma_0_chromatech_sold_products</name>
-            <sequence/>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:55:12</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>508c6114831272d0a7dca9e0deaad3ef</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:55:12</sys_updated_on>
-            <value>Coolers</value>
+            <sys_updated_on>2026-01-03 15:26:27</sys_updated_on>
+            <value>Walk-In</value>
         </sys_choice>
     </sys_choice>
 </record_update>

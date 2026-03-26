@@ -26,7 +26,7 @@ With roles: admin</description>
         <sys_updated_by>ahmed.olagunju</sys_updated_by>
         <sys_updated_on>2026-01-05 18:21:49</sys_updated_on>
         <table>sys_user</table>
-        <test display_value="My Test">80fc54818356b6d0a7dca9e0deaad387</test>
+        <test display_value="My Test1">80fc54818356b6d0a7dca9e0deaad387</test>
         <timeout/>
         <warning_message/>
     </sys_atf_step>

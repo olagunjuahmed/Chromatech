@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_type" label="Type" language="en" table="var__m_sys_atf_parameter_variable_e5ba5b4983eab654a7dca9e0deaad36a">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_type</element>
+            <help/>
+            <hint/>
+            <label>Type</label>
+            <language>en</language>
+            <name>var__m_sys_atf_parameter_variable_e5ba5b4983eab654a7dca9e0deaad36a</name>
+            <plural>Type</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>ahmed.olagunju</sys_created_by>
+            <sys_created_on>2026-03-26 10:48:41</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Type</sys_name>
+            <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_atf_parameter_variable_e5ba5b4983eab654a7dca9e0deaad36a_u_type_en</sys_update_name>
+            <sys_updated_by>ahmed.olagunju</sys_updated_by>
+            <sys_updated_on>2026-03-26 10:48:41</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

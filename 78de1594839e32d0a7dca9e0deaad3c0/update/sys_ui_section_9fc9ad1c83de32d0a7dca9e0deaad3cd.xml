@@ -4,13 +4,13 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>3c7a25dc83de32d0a7dca9e0deaad335</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>02c29b5783623210a7dca9e0deaad381</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>requester</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b87a25dc83de32d0a7dca9e0deaad336</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>86c29b5783623210a7dca9e0deaad382</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>first_reported_on</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>387a25dc83de32d0a7dca9e0deaad337</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>42c29b5783623210a7dca9e0deaad383</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>assigned_to</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b47a25dc83de32d0a7dca9e0deaad338</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>0ec29b5783623210a7dca9e0deaad383</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,153 +60,265 @@
             <element>assignment_group</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>347a25dc83de32d0a7dca9e0deaad339</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>c6c29b5783623210a7dca9e0deaad384</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vip</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>82c29b5783623210a7dca9e0deaad385</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b07a25dc83de32d0a7dca9e0deaad33a</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>4ec29b5783623210a7dca9e0deaad385</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>contact_type</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>307a25dc83de32d0a7dca9e0deaad33b</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>0ac29b5783623210a7dca9e0deaad386</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>priority</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>bc7a25dc83de32d0a7dca9e0deaad33b</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>c2c29b5783623210a7dca9e0deaad387</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>sys_created_by</element>
-            <position>8</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>3c7a25dc83de32d0a7dca9e0deaad33c</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>8ec29b5783623210a7dca9e0deaad387</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>phone</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>4ac29b5783623210a7dca9e0deaad388</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>email</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>06c29b5783623210a7dca9e0deaad389</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>place</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>cec29b5783623210a7dca9e0deaad389</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>approval</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>8ac29b5783623210a7dca9e0deaad38a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>issue_category</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>46c29b5783623210a7dca9e0deaad38b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>issue_state</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>02c29b5783623210a7dca9e0deaad38c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>on_hold_reason</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>cac29b5783623210a7dca9e0deaad38c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>active</element>
-            <position>9</position>
+            <position>17</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b87a25dc83de32d0a7dca9e0deaad33d</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>86c29b5783623210a7dca9e0deaad38d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>10</position>
+            <position>18</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>387a25dc83de32d0a7dca9e0deaad33e</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>42c29b5783623210a7dca9e0deaad38e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>short_description</element>
-            <position>11</position>
+            <position>19</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b47a25dc83de32d0a7dca9e0deaad33f</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>0ec29b5783623210a7dca9e0deaad38e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>description</element>
-            <position>12</position>
+            <position>20</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>347a25dc83de32d0a7dca9e0deaad340</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>c6c29b5783623210a7dca9e0deaad38f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>work_notes</element>
-            <position>13</position>
+            <position>21</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-03 15:45:58</sys_created_on>
-            <sys_id>b07a25dc83de32d0a7dca9e0deaad341</sys_id>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>82c29b5783623210a7dca9e0deaad390</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:45:58</sys_updated_on>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>product</element>
-            <position>14</position>
-            <sys_created_by>adeayo.akanni</sys_created_by>
-            <sys_created_on>2026-01-03 15:53:10</sys_created_on>
-            <sys_id>1a1c61d0831272d0a7dca9e0deaad34b</sys_id>
+            <position>22</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-25 17:19:17</sys_created_on>
+            <sys_id>4ec29b5783623210a7dca9e0deaad390</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1864306_chroma_0_chromatech_customer_queries" sys_domain="global" view="Default view">9fc9ad1c83de32d0a7dca9e0deaad3cd</sys_ui_section>
-            <sys_updated_by>adeayo.akanni</sys_updated_by>
-            <sys_updated_on>2026-01-03 15:53:10</sys_updated_on>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-25 17:19:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

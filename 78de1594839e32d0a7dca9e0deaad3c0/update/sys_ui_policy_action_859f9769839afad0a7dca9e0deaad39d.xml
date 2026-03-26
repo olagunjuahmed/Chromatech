@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>phone</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>adeayo.akanni</sys_created_by>
+        <sys_created_on>2026-01-07 21:30:38</sys_created_on>
+        <sys_id>859f9769839afad0a7dca9e0deaad39d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>phone</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_ui_policy_action_859f9769839afad0a7dca9e0deaad39d</sys_update_name>
+        <sys_updated_by>adeayo.akanni</sys_updated_by>
+        <sys_updated_on>2026-01-07 21:30:38</sys_updated_on>
+        <table>x_1864306_chroma_0_chromatech_customer_queries</table>
+        <ui_policy display_value="If ‘Contact type’ is ‘Phone,’ the ‘Phone’ field should be visible and  mandatory. ">8c5f5b65839afad0a7dca9e0deaad367</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=859f9769839afad0a7dca9e0deaad39d"/>
+</record_update>

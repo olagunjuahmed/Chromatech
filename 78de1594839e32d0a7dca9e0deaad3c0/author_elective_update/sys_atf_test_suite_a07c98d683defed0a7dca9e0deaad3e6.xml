@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite">
+    <sys_atf_test_suite action="DELETE">
+        <active>true</active>
+        <description/>
+        <input_filter/>
+        <name>Assignment 3 Test Suite</name>
+        <parent/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test_suite</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-09 15:13:39</sys_created_on>
+        <sys_id>a07c98d683defed0a7dca9e0deaad3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assignment 3 Test Suite</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_update_name>sys_atf_test_suite_a07c98d683defed0a7dca9e0deaad3e6</sys_update_name>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-09 15:13:39</sys_updated_on>
+    </sys_atf_test_suite>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</application>
+        <file_path/>
+        <instance_id>01c9397ffb1f16588515f4344eefdc2e</instance_id>
+        <instance_name>dev294854</instance_name>
+        <name>sys_atf_test_suite_a07c98d683defed0a7dca9e0deaad3e6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite"><sys_atf_test_suite action="INSERT_OR_UPDATE"><active>true</active><description/><input_filter/><name>Assignment 3 Test Suite</name><parent/><sn_atf_tg_generated>false</sn_atf_tg_generated><sys_class_name>sys_atf_test_suite</sys_class_name><sys_created_by>ahmed.olagunju</sys_created_by><sys_created_on>2026-01-09 15:13:39</sys_created_on><sys_id>a07c98d683defed0a7dca9e0deaad3e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Assignment 3 Test Suite</sys_name><sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope><sys_update_name>sys_atf_test_suite_a07c98d683defed0a7dca9e0deaad3e6</sys_update_name><sys_updated_by>ahmed.olagunju</sys_updated_by><sys_updated_on>2026-01-09 15:13:39</sys_updated_on></sys_atf_test_suite></record_update>]]></payload>
+        <payload_hash>890100421</payload_hash>
+        <record_name>Assignment 3 Test Suite</record_name>
+        <reverted_from/>
+        <source>c405d501831eb6d0a7dca9e0deaad343</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-09 15:13:39</sys_created_on>
+        <sys_id>399cdcd683defed0a7dca9e0deaad33b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba35203b10000001</sys_recorded_at>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-09 15:13:39</sys_updated_on>
+        <type>Test Suite</type>
+        <update_guid>f59cdcd6e8defed09dd29b335e4cd93a</update_guid>
+        <update_guid_history>f59cdcd6e8defed09dd29b335e4cd93a:890100421</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ahmed.olagunju</sys_created_by>
+        <sys_created_on>2026-01-18 20:35:16</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_test_suite">sys_atf_test_suite</sys_db_object>
+        <sys_id>066e0a7c88614df080488563910d8100</sys_id>
+        <sys_metadata>a07c98d683defed0a7dca9e0deaad3e6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assignment 3 Test Suite</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1864306_chroma_0">78de1594839e32d0a7dca9e0deaad3c0</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">78de1594839e32d0a7dca9e0deaad3c0</sys_scope>
+        <sys_scope_delete display_value="">02431bca914143a8803f41ed133198c4</sys_scope_delete>
+        <sys_update_name>sys_atf_test_suite_a07c98d683defed0a7dca9e0deaad3e6</sys_update_name>
+        <sys_update_version display_value="sys_atf_test_suite_a07c98d683defed0a7dca9e0deaad3e6">399cdcd683defed0a7dca9e0deaad33b</sys_update_version>
+        <sys_updated_by>ahmed.olagunju</sys_updated_by>
+        <sys_updated_on>2026-01-18 20:35:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
